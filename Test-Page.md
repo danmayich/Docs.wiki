@@ -71,6 +71,7 @@ class Program
         Console.WriteLine($"Diversity strength: {diversityStrength}");
     }
 }
+```
 
 5. License
 WonderTool is licensed under the MIT License.
