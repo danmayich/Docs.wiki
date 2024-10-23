@@ -1,0 +1,1 @@
+Can have custom footers on the wiki pages
