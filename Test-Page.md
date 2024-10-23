@@ -73,5 +73,5 @@ class Program
 }
 ```
 
-5. License
+## 5. License
 WonderTool is licensed under the MIT License.
