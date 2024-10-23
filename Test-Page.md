@@ -1,39 +1,52 @@
-Made Up Documentation
-This made up documentation covers a feature called WonderTool in both JavaScript and C#. WonderTool is an imaginary utility that calculates the strength of a given string based on its length and character diversity.
+# Made Up Documentation
 
-Table of Contents
-[Introduction](https://chat-beta.embrace.dev/chat#introduction)
-[Installation](https://chat-beta.embrace.dev/chat#installation)
-[Usage](https://chat-beta.embrace.dev/chat#usage)
-[Examples](https://chat-beta.embrace.dev/chat#examples)
-[License](https://chat-beta.embrace.dev/chat#license)
+This made up documentation covers a feature called `WonderTool` in both JavaScript and C#. `WonderTool` is an imaginary utility that calculates the strength of a given string based on its length and character diversity.
 
-1. Introduction
-WonderTool is a powerful utility for calculating string strength. It is available in both JavaScript and C#. With WonderTool, you can:
+## Table of Contents
 
-Determine a string’s strength based on its length
-Calculate string’s strength based on its character diversity
+1. [Introduction](#introduction)
+2. [Installation](#installation)
+3. [Usage](#usage)
+4. [Examples](#examples)
+5. [License](#license)
 
-2. Installation
-JavaScript
-To install with npm: npm install WonderTool
+<a name="introduction"></a>
+## 1. Introduction
 
-Then, import the package: const WonderTool = require("WonderTool");
+`WonderTool` is a powerful utility for calculating string strength. It is available in both JavaScript and C#. With `WonderTool`, you can:
 
-C#
-To install, add the WonderTool.dll to your project’s references.
+- Determine a string's strength based on its length
+- Calculate string's strength based on its character diversity
 
-Then, include the namespace: using WonderTool;
+<a name="installation"></a>
+## 2. Installation
 
+### JavaScript
 
-3. Usage
-WonderTool has two main methods:
+To install with npm: `npm install WonderTool`
 
-calculateLengthStrength(str) - Calculates the strength of a string based on its length
-calculateDiversityStrength(str) - Calculates the strength of a string based on its character diversity
+Then, import the package: `const WonderTool = require("WonderTool");`
 
-4. Examples
-JavaScript
+### C#
+
+To install, add the `WonderTool.dll` to your project's references.
+
+Then, include the namespace: `using WonderTool;`
+
+<a name="usage"></a>
+## 3. Usage
+
+`WonderTool` has two main methods:
+
+- `calculateLengthStrength(str)` - Calculates the strength of a string based on its length
+- `calculateDiversityStrength(str)` - Calculates the strength of a string based on its character diversity
+
+<a name="examples"></a>
+## 4. Examples
+
+### JavaScript
+
+```javascript
 const WonderTool = require("WonderTool");
 
 const input = "Hello, world!";
